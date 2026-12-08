@@ -12,7 +12,7 @@ Before any work can start, the CIO wants a clear understanding of the Network Mo
 
 ## Before you start
 
-- The six **BI** lab files are in your OneDrive folder **PM-Copilot-Lab** (see the [README](README.md)).
+- The six **BI** lab files are in your OneDrive folder **PM-Copilot-Lab** (see the [lab guide](00-README.md)).
 - Open https://m365.cloud.microsoft and sign in.
 - Turn on **Work** mode. Leave the response mode on **Auto**.
 
@@ -98,4 +98,4 @@ Using /<your project document>, create a milestone plan, a 3-level WBS and a RAC
 
 ---
 
-⬅️ [README](README.md) | ➡️ [Exercise 2: Project Insights and Stakeholder Communications](02-Exercise-Project-Insights-and-Stakeholder-Comms.md)
+⬅️ [Lab guide](00-README.md) | ➡️ [Exercise 2: Project Insights and Stakeholder Communications](02-Exercise-Project-Insights-and-Stakeholder-Comms.md)
